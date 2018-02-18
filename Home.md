@@ -14,3 +14,4 @@ start capturing the tests and validation for each API and the request chains tha
 
 start writing the pre-requisite and, and java script code thats required for validation 
 
+- For better folder structures ( create folders in the form of module independent testing) 
